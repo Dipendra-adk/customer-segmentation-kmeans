@@ -1,19 +1,62 @@
-# Customer Segmentation using K-Means Clustering
+📌 1. Project Title
 
-## Overview
-Unsupervised ML project to segment retail customers based on
-age, income, and spending behavior using K-Means clustering.
+Customer Segmentation Analysis using Excel, SQL & Python
 
-## Dataset
-Mall Customer Segmentation Data — 200 customers, 5 features (Kaggle)
+🧠 2. Problem Statement
 
-## Tech Stack
-Python · Pandas · Scikit-learn · Matplotlib · Seaborn · Jupyter
+In today’s competitive market, businesses need to understand their customers to improve marketing strategies, increase sales, and enhance customer retention.
 
-## Project Structure
-- `data/` — raw and processed datasets
-- `notebooks/` — step-by-step analysis notebooks
-- `outputs/` — saved figures and models
+However, most businesses treat all customers the same, which leads to:
+
+Ineffective marketing campaigns
+Poor customer targeting
+Low return on investment (ROI)
+
+👉 This project aims to solve this problem by segmenting customers into distinct groups based on their behavior and demographics.
+
+🎯 3. Business Objective
+
+The main objective of this project is to:
+
+Identify different customer segments
+Understand customer purchasing behavior
+Help businesses target the right customers
+Improve marketing efficiency
+📌 Key Questions:
+Who are the high-value customers?
+Which customers spend the most?
+Are there groups with high income but low spending?
+How can marketing strategies be improved for each segment?
+
+📊 4. Dataset Description
+
+This project uses the Customer Segmentation Dataset by Smit Raval
+
+Features include:
+Customer ID
+Gender
+Age
+Annual Income
+Spending Score
+Profession / Work Experience
+
+🔍 5. Project Scope
+
+This project will cover:
+
+✅ Data Analysis
+Data cleaning and preprocessing
+Exploratory Data Analysis (EDA)
+✅ Data Querying
+SQL-based analysis for business insights
+✅ Machine Learning
+Customer segmentation using
+K-Means Clustering
+✅ Visualization
+Charts and dashboards using tools like
+Power BI or
+
+Scikit-learn
 
 ## Status
 🚧 In Progress
