@@ -13,7 +13,7 @@
 An insurance company has pre-segmented **53,503 customers** into 5 groups.  
 The business needs to understand **who is in each segment** so that marketing, product, and pricing teams can take targeted action — rather than treating all customers the same.
 
-> **Project type:** Pure data analytics (no machine learning).  
+> **Project type:** Pure data analytics.  
 > The segments already exist — our job is to understand and explain them.
 
 ---
@@ -39,27 +39,27 @@ The business needs to understand **who is in each segment** so that marketing, p
 Customer-Segmentation-Analysis/
 │
 ├── data/
-│   ├── raw/                                  ← original CSV (never modified)
+│   ├── raw/                                 
 │   │   └── customer_segmentation_data.csv
 │   └── processed/
-│       ├── customer_segmentation_CLEAN.csv   ← output of Phase 2
-│       └── customer_segmentation_LABELLED.csv← output of Phase 5
+│       ├── customer_segmentation_CLEAN.csv   
+│       └── customer_segmentation_LABELLED.csv
 │
 ├── notebooks/
-│   ├── Problem_Understanding.ipynb           ← Phase 1
-│   ├── Data_Cleaning.ipynb                   ← Phase 2
-│   ├── SQL_Analysis.ipynb                    ← Phase 3
-│   ├── EDA.ipynb                             ← Phase 4
-│   └── Final_report.ipynb                    ← Phase 5
+│   ├── Problem_Understanding.ipynb            Phase 1
+│   ├── Data_Cleaning.ipynb                    Phase 2
+│   ├── SQL_Analysis.ipynb                     Phase 3
+│   ├── EDA.ipynb                              Phase 4
+│   └── Final_report.ipynb                     Phase 5
 │
 ├── sql/
-│   └── analysis.sql                          ← 5 business queries
+│   └── analysis.sql                          
 │
 ├── dashboard/
-│   └── app.py                                ← Streamlit dashboard
+│   └── app.py                               
 │
 ├── outputs/
-│   ├── charts/                               ← all saved charts
+│   ├── charts/                               
 │   └── reports/
 │       ├── segment_profiles.csv
 │       └── Final_Report.md
@@ -73,7 +73,7 @@ Customer-Segmentation-Analysis/
 ##  Analytics Pipeline
 
 ```
-Phase 1  →  Phase 2  →  Phase 3  →  Phase 4  →  Phase 5  →  Dashboard
+Phase 1  ->  Phase 2  ->  Phase 3  ->  Phase 4  ->  Phase 5  ->  Dashboard
 Problem     Cleaning     SQL          EDA          Report      Streamlit
 Setup       & QC         Analysis     Charts       + Labels    App
 ```
